@@ -1,4 +1,4 @@
-package lk.carecode.testlab.model;
+package lk.carecode.lims.model;
 
 import java.io.Serializable;
 import javax.persistence.*;

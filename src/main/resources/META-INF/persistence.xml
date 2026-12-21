@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <persistence version="2.2" xmlns="http://xmlns.jcp.org/xml/ns/persistence">
-  <persistence-unit name="testlabPU" transaction-type="JTA">
-    <jta-data-source>jdbc/testlab</jta-data-source>
-    <class>lk.carecode.testlab.model.Client</class>
-    <class>lk.carecode.testlab.model.CustodyEvent</class>
-    <class>lk.carecode.testlab.model.LabSample</class>
-    <class>lk.carecode.testlab.model.LabUser</class>
-    <class>lk.carecode.testlab.model.NumberSequence</class>
-    <class>lk.carecode.testlab.model.PermittedLimit</class>
-    <class>lk.carecode.testlab.model.ResultChange</class>
-    <class>lk.carecode.testlab.model.StorageLocation</class>
-    <class>lk.carecode.testlab.model.TestMethod</class>
-    <class>lk.carecode.testlab.model.TestOrder</class>
-    <class>lk.carecode.testlab.model.TestRequest</class>
+  <persistence-unit name="limsPU" transaction-type="JTA">
+    <jta-data-source>jdbc/carecodeLims</jta-data-source>
+    <class>lk.carecode.lims.model.Client</class>
+    <class>lk.carecode.lims.model.CustodyEvent</class>
+    <class>lk.carecode.lims.model.LabSample</class>
+    <class>lk.carecode.lims.model.LabUser</class>
+    <class>lk.carecode.lims.model.NumberSequence</class>
+    <class>lk.carecode.lims.model.PermittedLimit</class>
+    <class>lk.carecode.lims.model.ResultChange</class>
+    <class>lk.carecode.lims.model.StorageLocation</class>
+    <class>lk.carecode.lims.model.TestMethod</class>
+    <class>lk.carecode.lims.model.TestOrder</class>
+    <class>lk.carecode.lims.model.TestRequest</class>
     <properties>
       <property name="javax.persistence.schema-generation.database.action" value="create"/>
     </properties>

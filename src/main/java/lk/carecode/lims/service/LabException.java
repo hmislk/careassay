@@ -1,4 +1,4 @@
-package lk.carecode.testlab.service;
+package lk.carecode.lims.service;
 
 import javax.ejb.ApplicationException;
 

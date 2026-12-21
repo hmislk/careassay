@@ -1,4 +1,4 @@
-package lk.carecode.testlab.service;
+package lk.carecode.lims.service;
 
 import static org.junit.jupiter.api.Assertions.*;
 
@@ -9,7 +9,7 @@ import java.util.function.Function;
 import javax.persistence.EntityManager;
 import javax.persistence.EntityManagerFactory;
 import javax.persistence.Persistence;
-import lk.carecode.testlab.model.*;
+import lk.carecode.lims.model.*;
 import org.junit.jupiter.api.*;
 
 class LabFlowTest {

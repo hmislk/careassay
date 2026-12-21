@@ -1,4 +1,4 @@
-package lk.carecode.testlab.model;
+package lk.carecode.lims.model;
 
 public enum RequestStatus {
     SUBMITTED, ACCEPTED, REJECTED

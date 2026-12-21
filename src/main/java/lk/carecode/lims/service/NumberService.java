@@ -1,10 +1,10 @@
-package lk.carecode.testlab.service;
+package lk.carecode.lims.service;
 
 import javax.ejb.Stateless;
 import javax.persistence.EntityManager;
 import javax.persistence.LockModeType;
 import javax.persistence.PersistenceContext;
-import lk.carecode.testlab.model.NumberSequence;
+import lk.carecode.lims.model.NumberSequence;
 
 @Stateless
 public class NumberService {
@@ -12,7 +12,7 @@ public class NumberService {
     public static final String REQUEST = "REQUEST";
     public static final String SAMPLE = "SAMPLE";
 
-    @PersistenceContext(unitName = "testlabPU")
+    @PersistenceContext(unitName = "limsPU")
     private EntityManager em;
 
     public NumberService() { }

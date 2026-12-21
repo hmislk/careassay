@@ -1,4 +1,4 @@
-package lk.carecode.testlab.service;
+package lk.carecode.lims.service;
 
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
@@ -8,13 +8,13 @@ import javax.ejb.Stateless;
 import javax.persistence.EntityManager;
 import javax.persistence.LockModeType;
 import javax.persistence.PersistenceContext;
-import lk.carecode.testlab.model.*;
+import lk.carecode.lims.model.*;
 
 /** Requests, sample receipt, storage and chain of custody. */
 @Stateless
 public class SampleService {
 
-    @PersistenceContext(unitName = "testlabPU")
+    @PersistenceContext(unitName = "limsPU")
     private EntityManager em;
     @EJB
     private NumberService numbers;

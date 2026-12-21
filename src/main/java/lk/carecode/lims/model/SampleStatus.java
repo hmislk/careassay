@@ -1,4 +1,4 @@
-package lk.carecode.testlab.model;
+package lk.carecode.lims.model;
 
 public enum SampleStatus {
     REGISTERED, RECEIVED, REJECTED, DISPOSED
