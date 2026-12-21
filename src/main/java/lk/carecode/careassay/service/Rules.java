@@ -1,8 +1,8 @@
-package lk.carecode.lims.service;
+package lk.carecode.careassay.service;
 
 import java.util.Arrays;
-import lk.carecode.lims.model.LabUser;
-import lk.carecode.lims.model.Role;
+import lk.carecode.careassay.model.LabUser;
+import lk.carecode.careassay.model.Role;
 
 final class Rules {
 

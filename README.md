@@ -1,6 +1,6 @@
-# CareCode LIMS
+# CareAssay
 
-An on-premises information system for laboratories that test food, water, environmental, toxicological and forensic samples. A sample does not need a patient.
+CareAssay by CareCode is an on-premises laboratory information management system (LIMS) for laboratories that test food, water, environmental, toxicological and forensic samples. A sample does not need a patient.
 
 Status: early development. Not ready for use in a laboratory.
 

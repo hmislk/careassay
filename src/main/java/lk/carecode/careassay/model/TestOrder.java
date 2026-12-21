@@ -1,4 +1,4 @@
-package lk.carecode.lims.model;
+package lk.carecode.careassay.model;
 
 import java.io.Serializable;
 import java.math.BigDecimal;

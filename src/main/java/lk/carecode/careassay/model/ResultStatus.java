@@ -1,4 +1,4 @@
-package lk.carecode.lims.model;
+package lk.carecode.careassay.model;
 
 public enum ResultStatus {
     ORDERED, ENTERED, REVIEWED, APPROVED

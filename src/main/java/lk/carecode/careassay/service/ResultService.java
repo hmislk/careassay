@@ -1,4 +1,4 @@
-package lk.carecode.lims.service;
+package lk.carecode.careassay.service;
 
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
@@ -7,13 +7,13 @@ import javax.ejb.Stateless;
 import javax.persistence.EntityManager;
 import javax.persistence.LockModeType;
 import javax.persistence.PersistenceContext;
-import lk.carecode.lims.model.*;
+import lk.carecode.careassay.model.*;
 
 /** Test orders and results. Order of work: enter, review, approve. */
 @Stateless
 public class ResultService {
 
-    @PersistenceContext(unitName = "limsPU")
+    @PersistenceContext(unitName = "careassayPU")
     private EntityManager em;
 
     public ResultService() { }

@@ -1,4 +1,4 @@
-package lk.carecode.lims.service;
+package lk.carecode.careassay.service;
 
 import javax.ejb.ApplicationException;
 
