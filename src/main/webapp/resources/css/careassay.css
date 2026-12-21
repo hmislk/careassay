@@ -1,0 +1,11 @@
+body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; font-size: 15px; color: #1d2b33; background: #f4f7f7; }
+.top { display: flex; flex-wrap: wrap; gap: 1.2rem; align-items: center; padding: .7rem 1.5rem; background: #0f4c4a; color: #fff; }
+.top a { color: #fff; text-decoration: none; }
+.top a:hover, .top a:focus { text-decoration: underline; }
+.brand { font-size: 1.2rem; font-weight: 600; }
+.right { margin-left: auto; }
+main { max-width: 1200px; margin: 1.5rem auto; padding: 0 1.5rem; }
+.box { max-width: 24rem; margin: 4rem auto; padding: 2rem; background: #fff; border: 1px solid #d5dedd; border-radius: 6px; }
+.field { margin-bottom: 1rem; }
+.field label { display: block; margin-bottom: .3rem; font-weight: 600; }
+.box .ui-inputfield, .box .ui-password { width: 100%; box-sizing: border-box; }

@@ -6,6 +6,7 @@
     <class>lk.carecode.careassay.model.CustodyEvent</class>
     <class>lk.carecode.careassay.model.LabSample</class>
     <class>lk.carecode.careassay.model.LabUser</class>
+    <class>lk.carecode.careassay.model.LoginEvent</class>
     <class>lk.carecode.careassay.model.NumberSequence</class>
     <class>lk.carecode.careassay.model.PermittedLimit</class>
     <class>lk.carecode.careassay.model.ResultChange</class>
@@ -14,7 +15,7 @@
     <class>lk.carecode.careassay.model.TestOrder</class>
     <class>lk.carecode.careassay.model.TestRequest</class>
     <properties>
-      <property name="javax.persistence.schema-generation.database.action" value="create"/>
+      <property name="eclipselink.ddl-generation" value="create-or-extend-tables"/>
     </properties>
   </persistence-unit>
 </persistence>

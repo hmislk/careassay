@@ -6,6 +6,7 @@
     <class>lk.carecode.careassay.model.CustodyEvent</class>
     <class>lk.carecode.careassay.model.LabSample</class>
     <class>lk.carecode.careassay.model.LabUser</class>
+    <class>lk.carecode.careassay.model.LoginEvent</class>
     <class>lk.carecode.careassay.model.NumberSequence</class>
     <class>lk.carecode.careassay.model.PermittedLimit</class>
     <class>lk.carecode.careassay.model.ResultChange</class>

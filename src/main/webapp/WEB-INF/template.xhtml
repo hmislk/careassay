@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:h="http://xmlns.jcp.org/jsf/html" xmlns:f="http://xmlns.jcp.org/jsf/core"
+      xmlns:ui="http://xmlns.jcp.org/jsf/facelets" xmlns:p="http://primefaces.org/ui">
+<h:head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title><ui:insert name="title"/> | CareAssay</title>
+  <h:outputStylesheet library="css" name="careassay.css"/>
+</h:head>
+<h:body>
+  <h:form id="menu" styleClass="top">
+    <h:link outcome="/app/index" styleClass="brand">CareAssay</h:link>
+    <h:link outcome="/app/users" rendered="#{currentUser.is('ADMIN')}">Users</h:link>
+    <span class="right">#{currentUser.user.fullName}</span>
+    <h:link outcome="/app/password">Password</h:link>
+    <h:commandLink id="logout" action="#{loginBean.logout}" value="Log out" immediate="true"/>
+  </h:form>
+  <main>
+    <h1><ui:insert name="title"/></h1>
+    <p:messages id="messages" closable="true"/>
+    <ui:insert name="content"/>
+  </main>
+</h:body>
+</html>
